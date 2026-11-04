@@ -98,4 +98,6 @@ footer a:hover{color:var(--lime)}
 @media(max-width:760px){.brand-support{gap:12px}.donation-header nav{justify-content:space-between}.header-donation{font-size:12px}}
 
 .lunar-art{background:#060b1a;flex:none}
+.subtle-art{background:#0f2a17;flex:none}
+.subtle-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
 .lunar-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
